@@ -81,7 +81,7 @@ export function useAccumulatorTrading({ ws, isConnected, isExhausted, isAuthenti
   } = useBaseTrading({ ws, isConnected, isExhausted, isAuthenticated, onAuthWSFailed, contractTypes: CONTRACT_TYPES });
 
   const [growthRate, setGrowthRate] = useState<GrowthRate>(0.01);
-  const [stake, setStake] = useState<string>('10');
+  const [stake, setStake] = useState<string>('1');
   const [takeProfit, setTakeProfit] = useState<string>('');
 
   // Extract growth_rate_range from the ACCU contract in contracts_for response
